@@ -208,7 +208,7 @@ I am a **Full-Stack Developer & AI Engineer** specializing in **Agentic AI archi
   <div align="center">
     <img src="https://github-profile-trophy.vercel.app/?username=aman-yadav-ds&theme=radical&no-frame=true&row=2&column=3&margin-w=15&margin-h=15" alt="GitHub Trophies" />
     <br/><br/>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=aman-yadav-ds&bg_color=0d1117&color=00d9ff&line=ff6e96&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
+    <img src="https://aman-activity-graph.vercel.app/graph?username=aman-yadav-ds&bg_color=0d1117&color=00d9ff&line=ff6e96&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
   </div>
 </details>
 
