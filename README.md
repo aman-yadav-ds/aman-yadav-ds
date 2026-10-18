@@ -1,146 +1,232 @@
-# <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px" /> Hi there! I'm Amandeep Yadav
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Data+Scientist+%26+MLOps+Engineer;Turning+Data+into+Insights;Building+Scalable+ML+Solutions;AI+%26+Deep+Learning+Enthusiast" alt="Typing SVG" />
-  
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500" height="300"/>
-  
-  [![Profile Views](https://komarev.com/ghpvc/?username=aman-yadav-ds&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/aman-yadav-ds)
-  [![GitHub followers](https://img.shields.io/github/followers/aman-yadav-ds?label=Followers&style=social)](https://github.com/aman-yadav-ds?tab=followers)
-  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://linkedin.com/in/amandeep-yadav-2251b325a)
-</div>
 
----
+  <!-- Animated Wave & Headline -->
+  <h1>
+    <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="32px" height="32px" />
+    Hi there, I'm Amandeep Yadav
+  </h1>
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="50" height="50"/> About Me
+  <!-- Dynamic Typing Animation -->
+  <a href="https://github.com/aman-yadav-ds">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=AI+Engineer+%26+Full-Stack+Developer;Architecting+Stateful+Multi-Agent+Systems+(LangGraph);Building+Scalable+Next.js+%26+TypeScript+Platforms;Deploying+Production+MLOps+Pipelines+on+GKE+%26+Docker" alt="Typing SVG" />
+  </a>
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+  <br/>
 
-I'm a dedicated **Data Scientist** and **MLOps Engineer** with a passion for transforming complex data into actionable insights. Currently focused on building end-to-end machine learning pipelines and exploring the latest in deep learning technologies. 
-[![Let's Connect](https://img.shields.io/badge/Portfolio-%230e75b6?style=flat&logo=google-chrome&logoColor=white)](https://portfolio-ds-chi.vercel.app/)
+  <!-- Top Quick-Action Badges -->
+  [![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=google-chrome&logoColor=black)](https://portfolio-ds-chi.vercel.app/)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amandeep-yadav-2251b325a)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ay2728850@gmail.com)
+  [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/aman-yadav-25)
+  [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/amanyadav74)
 
-- 🔭 **Currently Working On:** [Financial Assistant](https://github.com/aman-yadav-ds/finance_assistant.git) - Building Personalized spending tracker.
-- 🌱 **Learning:** Advanced MLOps practices, Deep Learning architectures, Tranformers, and Cloud-native ML solutions
-- 🎯 **Looking to Collaborate:** Open-source ML projects, particularly NLP and computer vision.
-- 💡 **Ask Me About:** CI/CD implementation, ML/DL concepts, Cloud Infrastructure and MLOps best practices.
-- ⚡ **Fun Fact:** Once I dive into a project, I don't stop until it's perfectly executed!
+  <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="50" height="50"/> Technical Skills
-
-### **Programming Languages**
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### **Machine Learning & Data Science**
-
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-FF6F00?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Seaborn](https://img.shields.io/badge/-Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### **MLOps & DevOps**
-
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![CircleCI](https://img.shields.io/badge/-CircleCI-343434?style=for-the-badge&logo=circleci&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/-Apache%20Airflow-231F20?style=for-the-badge&logo=apache-airflow&logoColor=white)
-
-### **Cloud & Databases**
-
-![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### **Web Technologies**
-
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="50" height="50"/> GitHub Achievements
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aman-yadav-ds&theme=radical&no-frame=true&row=2&column=3&margin-w=15&margin-h=15" alt="GitHub Trophies" />
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="50" height="50"/> GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=aman-yadav-ds&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=FF6E96&text_color=FFFFFF&icon_color=FF6E96"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aman-yadav-ds&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6E96&text_color=FFFFFF"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aman-yadav-ds&theme=radical&hide_border=true&background=0D1117&ring=FF6E96&fire=FF6E96&currStreakLabel=FF6E96" alt="GitHub Streak" />
-</div>
-
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## <img src="https://media.giphy.com/media/3iyKHMIKg5VWG6qHUm/giphy.gif" width="50" height="50"/> What I Bring to the Table
-
-- **End-to-End ML Pipeline Development:** From data ingestion to model deployment and monitoring
-- **Scalable MLOps Solutions:** Implementing CI/CD for ML models with containerization and orchestration
-- **Deep Learning Expertise:** Computer vision, NLP, and recommendation systems
-- **Cloud-Native Architecture:** Building ML solutions on cloud platforms with microservices
-- **Data Engineering:** ETL pipelines, real-time data processing, and database optimization
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="50" height="50"/> Featured Projects
-
-### 🎬 [Anime Recommender System](https://github.com/aman-yadav-ds/anime-recommender)
-Building a sophisticated recommendation engine using collaborative filtering and deep learning techniques.
-
-### 🎯 Financial Assistant *(Coming Soon)*
-Personalized financial alert and spend tracking.
-
-📂 **Explore all my projects:** [GitHub Repositories](https://github.com/aman-yadav-ds?tab=repositories)
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="50" height="50"/> Let's Connect!
-
-<div align="center">
-<img src="https://media.giphy.com/media/JqmupuTVZYaQX5s094/giphy.gif" width="200" height="150">
-</div>
-
-I'm always excited to collaborate on interesting projects and discuss the latest in ML/AI!
-
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5)](https://linkedin.com/in/amandeep-yadav-2251b325a)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=1DA1F2)](https://twitter.com/delulu_aman)
-[![Kaggle](https://img.shields.io/badge/-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=20BEFF)](https://kaggle.com/amanyadav74)
-[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=FFA116)](https://www.leetcode.com/aman-yadav-25)
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F)](https://instagram.com/delulu.aman)
+  [![Profile Views](https://komarev.com/ghpvc/?username=aman-yadav-ds&label=Profile%20Views&color=0e75b6&style=flat-square)](https://github.com/aman-yadav-ds)
+  [![GitHub Followers](https://img.shields.io/github/followers/aman-yadav-ds?label=Followers&style=flat-square&logo=github)](https://github.com/aman-yadav-ds?tab=followers)
 
 </div>
 
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="35" height="35"/> About Me
+
+<img align="right" alt="Coding" width="360" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+
+I am a **Full-Stack Developer & AI Engineer** specializing in **Agentic AI architectures**, **scalable MLOps pipelines**, and **high-performance web applications**. I bridge the gap between complex deep learning / LLM inference backends and responsive, production-grade user interfaces.
+
+- 🎓 **Education:** Advanced Certification in Data Science & AI from **IIT Guwahati (Daksh Gurukul)** & B.Sc. in CS & Mathematics from **Kumaon University**.
+- 💼 **Production Experience:** Architected multi-tenant Enterprise ERP systems (**Next.js, Supabase, PostgreSQL, Drizzle ORM**) and full-scale B2B digital platforms (**Koreva9**) ranking **#1 on Google Search**.
+- 🤖 **Core AI Focus:** Multi-Agent orchestration (**LangGraph**), Hybrid **GraphRAG** (**Neo4j + ChromaDB**), Local LLM quantization, and containerized model serving (**FastAPI, Docker, GKE**).
+- ⚡ **Engineering Philosophy:** If a system isn't observable, low-latency, and production-ready, it isn't finished yet.
+
+<details>
+  <summary><b>🔍 Click to Expand: What I Bring to Engineering Teams</b></summary>
+  <br/>
+  <ul>
+    <li><b>Stateful Agentic Systems:</b> Designing Supervisor/Worker multi-agent workflows with LangGraph, tool-calling, graph validation loops, and persistent semantic memory.</li>
+    <li><b>Production Full-Stack Web:</b> Building type-safe, multi-tenant platforms using Next.js (App Router & Server Actions), TypeScript, Tailwind CSS, Supabase (RLS/RBAC), and PostgreSQL.</li>
+    <li><b>End-to-End MLOps & Cloud:</b> Automating model training, containerization, and zero-downtime CI/CD deployments using Docker, Jenkins, and Google Kubernetes Engine (GKE).</li>
+    <li><b>Technical SEO & Edge Delivery:</b> Securing and accelerating web apps via Cloudflare DNS/Edge caching, dynamic metadata/sitemaps, and automated lead pipelines.</li>
+  </ul>
+</details>
+
+<br clear="right"/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="35" height="35"/> Featured Engineering & AI Systems
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎙️ Edith — Multi-Agent Voice & OS Assistant</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Whisper_STT-000000?style=flat-square&logo=openai&logoColor=white"/>
+      </p>
+      <p>A stateful <b>Supervisor/Worker Multi-Agent system</b> built with LangGraph capable of autonomous task delegation, local OS tool calling, and bidirectional voice interaction.</p>
+      <details>
+        <summary><b>⚡ Key Metrics & Architecture</b></summary>
+        <ul>
+          <li><b>+30% workflow efficiency</b> via stateful LangGraph routing & OS tool execution.</li>
+          <li><b>20–40ms semantic memory retrieval</b> across past conversations using ChromaDB.</li>
+          <li><b>Sub-500ms voice turnaround</b> combining Whisper STT and neural TTS pipelines.</li>
+        </ul>
+      </details>
+      <p align="center">
+        <a href="https://github.com/aman-yadav-ds/Edith"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🕸️ Hybrid GraphRAG & AI Reasoning Engine</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Vector_DB-FF6E96?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Local_LLMs-4-bit_Quant-success?style=flat-square"/>
+      </p>
+      <p>A hybrid knowledge-graph and vector retrieval engine indexing <b>5,000+ entities and 20,000+ relational edges</b> for high-precision multi-hop reasoning on consumer hardware.</p>
+      <details>
+        <summary><b>⚡ Key Metrics & Architecture</b></summary>
+        <ul>
+          <li><b>+35% multi-hop retrieval precision</b> compared to baseline vector-only RAG.</li>
+          <li><b>-30% hallucination rate</b> using stateful LangGraph node validation loops.</li>
+          <li><b>-75% VRAM footprint</b> via 4-bit quantization, running smoothly on 8GB VRAM GPUs.</li>
+        </ul>
+      </details>
+      <p align="center">
+        <a href="https://github.com/aman-yadav-ds"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎬 Scalable Deep Learning Recommender (GKE)</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Kubernetes_(GKE)-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Jenkins_CI/CD-D24939?style=flat-square&logo=jenkins&logoColor=white"/>
+      </p>
+      <p>Production recommendation engine powered by <b>Neural Collaborative Filtering (NCF)</b> trained on <b>~8M user-item interactions</b>, deployed with automated CI/CD on Google Cloud.</p>
+      <details>
+        <summary><b>⚡ Key Metrics & Architecture</b></summary>
+        <ul>
+          <li><b>Sub-50ms real-time retrieval</b> across ~8M interactions via Dot Product Similarity.</li>
+          <li><b>Under 10-minute deployments</b> with zero-downtime rolling updates via Jenkins & GKE.</li>
+          <li><b>99.9% service availability</b> under fluctuating traffic loads on GCP infrastructure.</li>
+        </ul>
+      </details>
+      <p align="center">
+        <a href="https://github.com/aman-yadav-ds/anime-recommender"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🏢 Multi-Tenant Enterprise ERP & B2B Web</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white"/>
+      </p>
+      <p>Full-stack production engineering spanning a <b>Multi-Tenant Warehouse & Supply Chain ERP</b> and the official <b>Koreva9 B2B Platform</b> with custom Server Actions and edge security.</p>
+      <details>
+        <summary><b>⚡ Key Metrics & Architecture</b></summary>
+        <ul>
+          <li><b>Sub-50ms PostgreSQL query latency</b> for real-time distributed warehouse tracking.</li>
+          <li><b>Strict RBAC & Supabase RLS</b> isolating workloads for 50+ daily concurrent users.</li>
+          <li><b>#1 Google Search Ranking</b> for brand queries via dynamic SEO, sitemaps & Cloudflare.</li>
+        </ul>
+      </details>
+      <p align="center">
+        <a href="https://koreva9.com"><img src="https://img.shields.io/badge/Live_Platform_(Koreva9)-00D9FF?style=for-the-badge&logo=google-chrome&logoColor=black"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
 <div align="center">
-  
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836)](mailto:ay2728850@gmail.com)
+  📂 <b>Explore more Computer Vision (Faster R-CNN) & Anomaly Detection (DBSCAN) repos:</b> <a href="https://github.com/aman-yadav-ds?tab=repositories"><b>All Repositories →</b></a>
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="35" height="35"/> Technical Arsenal
+
+<div align="center">
+
+### **🤖 Agentic AI, LLMs & Machine Learning**
+![LangChain / LangGraph](https://img.shields.io/badge/LangGraph_%26_LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j_(GraphRAG)-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
+
+### **💻 Full-Stack Web & API Engineering**
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+
+### **☁️ Cloud, Databases & MLOps Infrastructure**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes_(GKE)-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins_CI/CD-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35" height="35"/> GitHub Telemetry & Achievements
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF6E96&center=true&vCenter=true&width=800&lines=%F0%9F%92%A1+%22Data+is+the+new+oil%2C+but+insights+are+the+refined+fuel+that+drives+innovation.%22;%F0%9F%9A%80+Always+learning%2C+always+building%2C+always+innovating!;%E2%9C%A8+Let's+transform+data+into+impact+together!" alt="Typing SVG" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=aman-yadav-ds&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF&icon_color=FF6E96" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aman-yadav-ds&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" alt="Top Languages" />
 </div>
 
 <div align="center">
-<img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="300" height="200">
+  <img src="https://streak-stats.demolab.com?user=aman-yadav-ds&theme=radical&hide_border=true&background=0D1117&ring=00D9FF&fire=FF6E96&currStreakLabel=00D9FF" alt="GitHub Streak" />
+</div>
+
+<details>
+  <summary align="center"><b>🏆 Click to View GitHub Trophies & Contribution Graph</b></summary>
+  <br/>
+  <div align="center">
+    <img src="https://github-profile-trophy.vercel.app/?username=aman-yadav-ds&theme=radical&no-frame=true&row=2&column=3&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+    <br/><br/>
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=aman-yadav-ds&bg_color=0d1117&color=00d9ff&line=ff6e96&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
+  </div>
+</details>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="35" height="35"/> Let's Build Together!
+
+<div align="center">
+
+  I'm currently open to **AI Engineer**, **GenAI / MLOps Engineer**, and **Full-Stack Developer** roles where I can ship high-impact systems from day one.
+
+  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amandeep-yadav-2251b325a)
+  [![Email](https://img.shields.io/badge/-ay2728850@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ay2728850@gmail.com)
+  [![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/delulu_aman)
+  [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/delulu.aman)
+
+  <br/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1000&color=FF6E96&center=true&vCenter=true&width=850&lines=%F0%9F%9A%80+%22Bridging+autonomous+AI+agents+with+production-grade+web+engineering.%22;%E2%9A%A1+Always+shipping%2C+always+optimizing%2C+always+scaling!" alt="Footer Typing SVG" />
+
 </div>
