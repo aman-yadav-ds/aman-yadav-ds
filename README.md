@@ -98,7 +98,7 @@ I am a **Full-Stack Developer & AI Engineer** specializing in **Agentic AI archi
         </ul>
       </details>
       <p align="center">
-        <a href="https://github.com/aman-yadav-ds"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+        <a href="https://github.com/aman-yadav-ds/irminsul_archive"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
       </p>
     </td>
   </tr>
