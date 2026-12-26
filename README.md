@@ -92,6 +92,12 @@ Building production multi-tenant web systems, containerized MLOps pipelines, and
   <img src="https://streak-stats.demolab.com?user=aman-yadav-ds&hide_border=true&background=0D1117&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
 </div>
 
+<br/>
+
+<div align="center">
+  <img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aman-yadav-ds&theme=github_dark" alt="Yearly Contributions Graph" />
+</div>
+
 ---
 
 <div align="center">
