@@ -95,7 +95,7 @@ Building production multi-tenant web systems, containerized MLOps pipelines, and
 <br/>
 
 <div align="center">
-  <img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aman-yadav-ds&theme=github_dark" alt="Yearly Contributions Graph" />
+  <img width="85%" src="https://ghchart.rshah.org/38bdf8/aman-yadav-ds" alt="Yearly Contribution Heatmap" />
 </div>
 
 ---
