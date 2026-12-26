@@ -95,7 +95,7 @@ Building production multi-tenant web systems, containerized MLOps pipelines, and
 <br/>
 
 <div align="center">
-  <img width="85%" src="https://ghchart.rshah.org/38bdf8/aman-yadav-ds" alt="Yearly Contribution Heatmap" />
+  <img width="85%" src="https://ghchart.rshah.org/aman-yadav-ds" alt="Yearly Contribution Heatmap" />
 </div>
 
 ---
